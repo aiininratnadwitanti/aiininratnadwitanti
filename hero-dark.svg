@@ -14,10 +14,10 @@
 <rect width="1200" height="300" fill="#0D1117"/>
 <rect x="0" y="0" width="1200" height="1" fill="#30363D"/>
 <rect x="0" y="299" width="1200" height="1" fill="#30363D"/>
-<line class="rule" x1="72" y1="56" x2="1128" y2="56" stroke="#58A6FF" stroke-opacity="0.4" stroke-width="1"/>
+<line class="rule" x1="72" y1="56" x2="1128" y2="56" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1"/>
 <text class="l1" x="72" y="146" font-family="'Palatino Linotype', Palatino, 'Book Antiqua', 'P052', 'URW Palladio L', Palladio, Georgia, 'DejaVu Serif', serif" font-size="68" letter-spacing="-0.5" fill="#F0F6FC">Aiinin Ratna Dwitanti</text>
 <text class="l2" x="72" y="192" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="21" fill="#8B949E">Web development, interface design, and IoT.</text>
-<text class="l3" x="1128" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.2" fill="#58A6FF">PORTFOLIO 2026</text>
+<text class="l3" x="1128" y="146" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.2" fill="#6E7681">PORTFOLIO 2026</text>
 <text class="l4" x="72" y="244" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Politeknik Negeri Malang</text>
 <text class="l4" x="1128" y="244" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Malang, Indonesia</text>
 </svg>

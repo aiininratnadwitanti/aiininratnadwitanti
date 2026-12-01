@@ -1,63 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-label="Komposisi bahasa per proyek">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" aria-label="Komposisi bahasa per proyek">
 <style>
 @media (prefers-reduced-motion: no-preference) {
   .b0_0 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.12s both; }
-  .t0_0 { animation: fade .45s ease-out 0.55s both; }
   .b0_1 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.20s both; }
   .b0_2 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.28s both; }
+  .m0 { animation: fade .5s ease-out 0.50s both; }
   .b1_0 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.12s both; }
-  .t1_0 { animation: fade .45s ease-out 0.55s both; }
   .b1_1 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.20s both; }
   .b1_2 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.28s both; }
+  .m1 { animation: fade .5s ease-out 0.50s both; }
   .b2_0 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.12s both; }
-  .t2_0 { animation: fade .45s ease-out 0.55s both; }
   .b2_1 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.20s both; }
-  .t2_1 { animation: fade .45s ease-out 0.63s both; }
   .b2_2 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.28s both; }
-  .t2_2 { animation: fade .45s ease-out 0.71s both; }
   .b2_3 { animation: grow .7s cubic-bezier(0.2, 0, 0, 1) 0.36s both; }
+  .m2 { animation: fade .5s ease-out 0.50s both; }
   @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 }
 </style>
-<rect width="1200" height="344" fill="#0D1117"/>
-<text x="72" y="54" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">KedataForm</text>
-<text x="72" y="74" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#6E7681">3 bahasa</text>
-<rect x="282" y="36" width="846" height="28" fill="#21262D"/>
-<g class="b0_0" style="transform-origin:282.00px 0px"><rect x="282.00" y="36" width="840.92" height="28" fill="#1F6FEB"/></g>
-<text class="t0_0" x="702.46" y="55" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">99.4%</text>
-<g class="b0_1" style="transform-origin:1122.92px 0px"><rect x="1122.92" y="36" width="4.23" height="28" fill="#6E7781"/></g>
-<g class="b0_2" style="transform-origin:1127.15px 0px"><rect x="1127.15" y="36" width="1.20" height="28" fill="#BC4C00"/></g>
-<rect x="282" y="36" width="846" height="28" fill="none" stroke="#30363D"/>
-<text x="72" y="142" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">Kost Finder</text>
-<text x="72" y="162" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#6E7681">3 bahasa</text>
-<rect x="282" y="124" width="846" height="28" fill="#21262D"/>
-<g class="b1_0" style="transform-origin:282.00px 0px"><rect x="282.00" y="124" width="842.62" height="28" fill="#1F6FEB"/></g>
-<text class="t1_0" x="703.31" y="143" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">99.6%</text>
-<g class="b1_1" style="transform-origin:1124.62px 0px"><rect x="1124.62" y="124" width="2.54" height="28" fill="#6E7781"/></g>
-<g class="b1_2" style="transform-origin:1127.15px 0px"><rect x="1127.15" y="124" width="1.20" height="28" fill="#BC4C00"/></g>
-<rect x="282" y="124" width="846" height="28" fill="none" stroke="#30363D"/>
-<text x="72" y="230" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">PatunganBeres</text>
-<text x="72" y="250" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#6E7681">4 bahasa</text>
-<rect x="282" y="212" width="846" height="28" fill="#21262D"/>
-<g class="b2_0" style="transform-origin:282.00px 0px"><rect x="282.00" y="212" width="408.62" height="28" fill="#8250DF"/></g>
-<text class="t2_0" x="486.31" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">48.3%</text>
-<g class="b2_1" style="transform-origin:690.62px 0px"><rect x="690.62" y="212" width="369.70" height="28" fill="#1B7C83"/></g>
-<text class="t2_1" x="875.47" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">43.7%</text>
-<g class="b2_2" style="transform-origin:1060.32px 0px"><rect x="1060.32" y="212" width="47.38" height="28" fill="#D29922"/></g>
-<text class="t2_2" x="1084.01" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0D1117">5.6%</text>
-<g class="b2_3" style="transform-origin:1107.70px 0px"><rect x="1107.70" y="212" width="20.30" height="28" fill="#6E7781"/></g>
-<rect x="282" y="212" width="846" height="28" fill="none" stroke="#30363D"/>
-<rect x="72" y="290" width="10" height="10" fill="#1F6FEB"/>
-<text x="88" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">TypeScript</text>
-<rect x="193.0" y="290" width="10" height="10" fill="#8250DF"/>
-<text x="209.0" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">Blade</text>
-<rect x="274.5" y="290" width="10" height="10" fill="#1B7C83"/>
-<text x="290.5" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">PHP</text>
-<rect x="340.2" y="290" width="10" height="10" fill="#D29922"/>
-<text x="356.2" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">JavaScript</text>
-<rect x="461.2" y="290" width="10" height="10" fill="#6E7781"/>
-<text x="477.2" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">CSS</text>
-<rect x="526.9" y="290" width="10" height="10" fill="#BC4C00"/>
-<text x="542.9" y="300" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">HTML</text>
+<rect width="1200" height="424" fill="#0D1117"/>
+<text x="72" y="22" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.1" fill="#6E7681">KOMPOSISI BAHASA PER PROYEK</text>
+<text x="72" y="58" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">KedataForm</text>
+<g class="b0_0" style="transform-origin:72.00px 0px"><rect x="72.00" y="72" width="1049.66" height="8" fill="#58A6FF" fill-opacity="0.95"/></g>
+<g class="b0_1" style="transform-origin:1121.66px 0px"><rect x="1121.66" y="72" width="5.28" height="8" fill="#58A6FF" fill-opacity="0.55"/></g>
+<g class="b0_2" style="transform-origin:1126.94px 0px"><rect x="1126.94" y="72" width="1.06" height="8" fill="#58A6FF" fill-opacity="0.34"/></g>
+<line x1="72" y1="80" x2="1128" y2="80" stroke="#30363D" stroke-width="1"/>
+<text class="m0" x="72" y="102" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#8B949E">TypeScript 99.4%  ·  CSS 0.5%</text>
+<text x="72" y="186" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">Kost Finder</text>
+<g class="b1_0" style="transform-origin:72.00px 0px"><rect x="72.00" y="200" width="1051.78" height="8" fill="#58A6FF" fill-opacity="0.95"/></g>
+<g class="b1_1" style="transform-origin:1123.78px 0px"><rect x="1123.78" y="200" width="3.17" height="8" fill="#58A6FF" fill-opacity="0.55"/></g>
+<g class="b1_2" style="transform-origin:1126.94px 0px"><rect x="1126.94" y="200" width="1.06" height="8" fill="#58A6FF" fill-opacity="0.34"/></g>
+<line x1="72" y1="208" x2="1128" y2="208" stroke="#30363D" stroke-width="1"/>
+<text class="m1" x="72" y="230" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#8B949E">TypeScript 99.6%</text>
+<text x="72" y="314" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">PatunganBeres</text>
+<g class="b2_0" style="transform-origin:72.00px 0px"><rect x="72.00" y="328" width="510.05" height="8" fill="#58A6FF" fill-opacity="0.95"/></g>
+<g class="b2_1" style="transform-origin:582.05px 0px"><rect x="582.05" y="328" width="461.47" height="8" fill="#58A6FF" fill-opacity="0.55"/></g>
+<g class="b2_2" style="transform-origin:1043.52px 0px"><rect x="1043.52" y="328" width="59.14" height="8" fill="#58A6FF" fill-opacity="0.34"/></g>
+<g class="b2_3" style="transform-origin:1102.66px 0px"><rect x="1102.66" y="328" width="25.34" height="8" fill="#58A6FF" fill-opacity="0.2"/></g>
+<line x1="72" y1="336" x2="1128" y2="336" stroke="#30363D" stroke-width="1"/>
+<text class="m2" x="72" y="358" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#8B949E">Blade 48.3%  ·  PHP 43.7%  ·  JavaScript 5.6%  ·  CSS 2.4%</text>
 </svg>
