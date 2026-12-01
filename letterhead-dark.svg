@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Aiinin Ratna Dwitanti">
+<rect width="1200" height="200" fill="#14161A"/>
+<rect x="0" y="0" width="1200" height="1" fill="#4A4C4F"/>
+<rect x="72" y="0" width="56" height="4" fill="#E0714E"/>
+<text x="72" y="132" font-family="'Palatino Linotype', Palatino, 'Book Antiqua', 'URW Palladio L', P052, 'Iowan Old Style', Georgia, serif" font-size="78" letter-spacing="-0.5" fill="#F4F1EA">Aiinin Ratna Dwitanti</text>
+<rect x="0" y="158" width="1200" height="1" fill="#2B2D30"/>
+<text x="72" y="184" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" letter-spacing="0.02" fill="#B4B6B9">Malang, Indonesia</text>
+<text x="1128" y="184" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" letter-spacing="0.02" fill="#B4B6B9">github.com/aiininratnadwitanti</text>
+<rect x="0" y="199" width="1200" height="1" fill="#2B2D30"/>
+</svg>

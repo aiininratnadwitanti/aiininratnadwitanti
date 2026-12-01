@@ -1,98 +1,80 @@
-<div align="center">
+﻿<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="letterhead-dark.svg">
+  <img src="letterhead-light.svg" width="100%" alt="Aiinin Ratna Dwitanti">
+</picture>
 
-<img src="hero (1).svg" width="100%" alt="Aiinin Ratna Dwitanti" />
+Mahasiswa Manajemen Informatika di Politeknik Negeri Malang. Saya merancang antarmuka web yang jelas, lalu memastikan sistem di belakangnya benar-benar bekerja.
 
-[LinkedIn](https://www.linkedin.com/in/aiinin-ratna-91b4903a9/) · [Email](mailto:aiininratna9@gmail.com) · [Instagram](https://instagram.com/aiininratna) · [GitHub](https://github.com/aiininratnadwitanti)
+[Email](mailto:aiininratna9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aiinin-ratna-91b4903a9/) · [Instagram](https://instagram.com/aiininratna)
 
-<br/>
+## Profil
 
-<img src="head-about (1).svg" width="100%" alt="Tentang saya" />
-<img src="about (1).svg" width="100%" alt="Profil dan bidang kerja" />
+Saya bekerja di persimpangan desain dan implementasi. Bagian yang saya nikmati adalah jarak antara keduanya: membaca kebutuhan, menyusun alur, lalu menulis kode yang membuat alur itu berjalan tanpa kejutan.
 
-<img src="head-skills.svg" width="100%" alt="Bahasa dan tools" />
-<img src="skills.svg" width="100%" alt="Tingkat penggunaan" />
-<img src="stack (1).svg" width="100%" alt="Tech stack" />
+- **Fokus**: web development, UI/UX, dan eksplorasi IoT.
+- **Status**: terbuka untuk kolaborasi, proyek freelance, atau diskusi seputar web dan desain antarmuka.
+- **Lokasi**: Malang, Indonesia.
 
-</div>
+## Keahlian
 
-<img src="head-web.svg" width="100%" alt="Proyek web" />
+Empat kelompok, sesuai yang benar-benar saya pakai di proyek. Tanda dalam kurung menunjukkan seberapa sering saya menyentuhnya, bukan penilaian mutu.
+
+| Kelompok | Yang saya pakai |
+| :--- | :--- |
+| Bahasa | C, C++, Python, Java, SQL, JavaScript dan TypeScript (harian), PHP (nyaman) |
+| Frontend | React, Vite, Tailwind, HTML, CSS (harian) |
+| Backend dan data | Node.js, Express, Laravel (nyaman), MySQL, MongoDB |
+| Perangkat dan alat | ESP32 dan Arduino (sedang dipelajari), Git, GitHub, Docker |
+
+## Proyek
 
 ### KedataForm Studio
 
 Aplikasi pembuat formulir dengan backend Express dan MySQL, login Google OAuth 2.0, serta frontend React 19, Vite, dan Tailwind. Seluruh data form, respons, dan pengguna tersimpan di MySQL.
 
-React, TypeScript, Express, MySQL
-
-[Repo](https://github.com/aiininratnadwitanti/kedataform) · [Demo](https://kedataform.vercel.app)
-
----
+React, TypeScript, Express, MySQL · [Kode](https://github.com/aiininratnadwitanti/kedataform) · [Demo](https://kedataform.vercel.app)
 
 ### Kost Finder
 
 Prototype UI/UX aplikasi pencarian kost: alur pencarian, filter, dan tampilan detail dengan data contoh. Fokus pada desain antarmuka, tanpa backend.
 
-React, TypeScript, UI/UX
-
-[Repo](https://github.com/aiininratnadwitanti/kost-finder)
-
----
+React, TypeScript, UI/UX · [Kode](https://github.com/aiininratnadwitanti/kost-finder)
 
 ### PatunganBeres
 
 Aplikasi split bill dan iuran bersama: scan struk dengan AI, hitung pajak dan service charge, lalu bagikan struk digital ke tiap peserta.
 
-Laravel, PHP, MySQL, Gemini AI
+Laravel, PHP, MySQL, Gemini AI · [Kode](https://github.com/aiininratnadwitanti/patunganberes)
 
-[Repo](https://github.com/aiininratnadwitanti/patunganberes)
+## Pengalaman
 
-<div align="center">
+**Magang**, PT Kedata Indonesia Digital, Yogyakarta · 5 bulan  
+Terlibat dalam pengerjaan berbagai proyek website, mulai dari sistem keuangan terintegrasi AI, website pemesanan penginapan, platform pembelajaran mahasiswa berbasis AI, hingga aplikasi Form Builder.
 
-<img src="head-org.svg" width="100%" alt="Pengalaman" />
+**PKL**, PT Kedata Indonesia Digital, Yogyakarta · 3 bulan  
+Memperoleh pengalaman kerja di bidang teknologi digital serta terlibat dalam proses pengerjaan proyek website dan pengembangan aplikasi.
 
-</div>
+**Helper fotografer**, Studio Foto Finest · 3 bulan, 2022-2023  
+Membantu persiapan studio, penataan properti, peralatan fotografi, dan proses pemotretan.
 
-#### Pengalaman profesional
+**PKL**, CV Meidita Seni Kreasi, Tulungagung · 3 bulan, 2022-2023  
+Bertugas sebagai helper fotografer dengan membantu persiapan peralatan dan kebutuhan pemotretan serta mendukung kegiatan operasional fotografi.
 
-| Peran | Detail |
-| :--- | :--- |
-| **Magang**, PT Kedata Indonesia Digital, Yogyakarta<br/><sub>5 bulan</sub> | Terlibat dalam pengerjaan berbagai proyek website, mulai dari sistem keuangan terintegrasi AI, website pemesanan penginapan, platform pembelajaran mahasiswa berbasis AI, hingga aplikasi Form Builder. |
-| **PKL**, PT Kedata Indonesia Digital, Yogyakarta<br/><sub>3 bulan</sub> | Memperoleh pengalaman kerja di bidang teknologi digital serta terlibat dalam proses pengerjaan proyek website dan pengembangan aplikasi. |
-| **Helper fotografer**, Studio Foto Finest<br/><sub>3 bulan · 2022-2023</sub> | Membantu persiapan studio, penataan properti, peralatan fotografi, dan proses pemotretan. |
-| **PKL**, CV Meidita Seni Kreasi, Tulungagung<br/><sub>3 bulan · 2022-2023</sub> | Bertugas sebagai helper fotografer dengan membantu persiapan peralatan dan kebutuhan pemotretan serta mendukung kegiatan operasional fotografi. |
+## Organisasi dan kampus
 
-#### Organisasi dan kampus
+**Keterlibatan dalam penelitian dosen**  
+Membantu proses pengumpulan data penelitian melalui pencarian, koordinasi, dan pengumpulan responden.
 
-| Peran | Detail |
-| :--- | :--- |
-| **Keterlibatan dalam penelitian dosen** | Membantu proses pengumpulan data penelitian melalui pencarian, koordinasi, dan pengumpulan responden. |
-| **Volunteer kampus dan PKKMB (tim PDD)** | Terlibat dalam berbagai kegiatan kampus sebagai tim Publikasi, Dekorasi, dan Dokumentasi (PDD), termasuk membantu persiapan dan pelaksanaan acara. |
-| **UKM Multimedia** | Mengikuti kegiatan UKM Multimedia untuk mengembangkan kemampuan di bidang multimedia, berorganisasi, dan bekerja sama dalam tim. |
+**Volunteer kampus dan PKKMB, tim PDD**  
+Terlibat dalam berbagai kegiatan kampus sebagai tim Publikasi, Dekorasi, dan Dokumentasi, termasuk membantu persiapan dan pelaksanaan acara.
 
-<div align="center">
+**UKM Multimedia**  
+Mengikuti kegiatan UKM Multimedia untuk mengembangkan kemampuan di bidang multimedia, berorganisasi, dan bekerja sama dalam tim.
 
-<br/>
+## Repositori
 
-<img src="head-stats (1).svg" width="100%" alt="Proyek di GitHub" />
+Tiga proyek di atas adalah yang paling mewakili cara saya bekerja. Sisanya ada di [daftar repositori](https://github.com/aiininratnadwitanti?tab=repositories).
 
-<p align="center">
-  <a href="https://github.com/aiininratnadwitanti/kedataform"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=aiininratnadwitanti&repo=kedataform&hide_border=true&bg_color=0B1C31&title_color=8CB8E6&text_color=F2F6FB&icon_color=8CB8E6&border_radius=16&disable_animations=true" alt="KedataForm Studio" /></a>
-  <a href="https://github.com/aiininratnadwitanti/kost-finder"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=aiininratnadwitanti&repo=kost-finder&hide_border=true&bg_color=0B1C31&title_color=8CB8E6&text_color=F2F6FB&icon_color=8CB8E6&border_radius=16&disable_animations=true" alt="Kost Finder" /></a>
-</p>
+## Kontak
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aiininratnadwitanti&layout=compact&langs_count=6&hide_border=true&bg_color=0B1C31&title_color=8CB8E6&text_color=F2F6FB&border_radius=16&disable_animations=true" alt="Bahasa yang paling sering dipakai" />
-</p>
-
-<p align="center"><a href="https://github.com/aiininratnadwitanti?tab=repositories">Lihat semua repositori</a></p>
-
-<img src="head-cta.svg" width="100%" alt="Mari terhubung" />
-
-Terbuka untuk kolaborasi, proyek freelance, atau diskusi seputar web dan desain antarmuka.
-
-[Kirim email](mailto:aiininratna9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aiinin-ratna-91b4903a9/) · [GitHub](https://github.com/aiininratnadwitanti) · [Instagram](https://instagram.com/aiininratna)
-
-<br/>
-
-<img src="footer (2).svg" width="100%" alt="Footer" />
-
-</div>
+Malang, Indonesia. Untuk kerja sama atau pertanyaan, email ke [aiininratna9@gmail.com](mailto:aiininratna9@gmail.com), atau sapa saya di [LinkedIn](https://www.linkedin.com/in/aiinin-ratna-91b4903a9/).
