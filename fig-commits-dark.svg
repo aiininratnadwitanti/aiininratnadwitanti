@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Jumlah commit per repositori">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" role="img" aria-label="Jumlah commit per repositori">
 <style>
 @media (prefers-reduced-motion: no-preference) {
   .v0 { animation: rise .75s cubic-bezier(0.2, 0, 0, 1) 0.10s both; }
@@ -11,16 +11,16 @@
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 }
 </style>
-<rect width="1200" height="350" fill="#0D1117"/>
-<line x1="72" y1="250" x2="1128" y2="250" stroke="#30363D" stroke-width="1"/>
-<g class="v0" style="transform-origin:248.0px 250px"><rect x="202.0" y="82.00" width="92" height="168.00" fill="#58A6FF" opacity="1.00"/></g>
-<text class="n0" x="248.0" y="68.00" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">55</text>
-<text x="248.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">KedataForm</text>
-<g class="v1" style="transform-origin:600.0px 250px"><rect x="554.0" y="225.56" width="92" height="24.44" fill="#58A6FF" opacity="0.78"/></g>
-<text class="n1" x="600.0" y="211.56" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">8</text>
-<text x="600.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">PatunganBeres</text>
-<g class="v2" style="transform-origin:952.0px 250px"><rect x="906.0" y="237.78" width="92" height="12.22" fill="#58A6FF" opacity="0.56"/></g>
-<text class="n2" x="952.0" y="223.78" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">4</text>
-<text x="952.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Kost Finder</text>
-<text x="72" y="318" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#6E7681">commit per repositori, diambil dari GitHub</text>
+<rect width="560" height="340" fill="#0D1117"/>
+<line x1="46" y1="250" x2="514" y2="250" stroke="#30363D" stroke-width="1"/>
+<g class="v0" style="transform-origin:124.0px 250px"><rect x="78.0" y="82.00" width="92" height="168.00" fill="#58A6FF" opacity="1.00"/></g>
+<text class="n0" x="124.0" y="68.00" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">55</text>
+<text x="124.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">KedataForm</text>
+<g class="v1" style="transform-origin:280.0px 250px"><rect x="234.0" y="225.56" width="92" height="24.44" fill="#58A6FF" opacity="0.78"/></g>
+<text class="n1" x="280.0" y="211.56" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">8</text>
+<text x="280.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">PatunganBeres</text>
+<g class="v2" style="transform-origin:436.0px 250px"><rect x="390.0" y="237.78" width="92" height="12.22" fill="#58A6FF" opacity="0.56"/></g>
+<text class="n2" x="436.0" y="223.78" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">4</text>
+<text x="436.0" y="280" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Kost Finder</text>
+<text x="46" y="318" font-family="'Segoe UI', Ubuntu, 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#6E7681">commit per repositori, diambil dari GitHub</text>
 </svg>
