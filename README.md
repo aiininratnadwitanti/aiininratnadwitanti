@@ -1,6 +1,6 @@
 ﻿<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" width="100%" alt="Aiinin Ratna Dwitanti. Web development, interface design, and IoT.">
+  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+  <img src="hero-light.svg" width="100%" alt="Aiinin Ratna Dwitanti. Web development, interface design, and IoT.">
 </picture>
 
 ## Tentang saya
@@ -34,7 +34,12 @@ Bahasa dan kerangka kerja yang saya pakai di proyek nyata:
 
 <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,react,vite,tailwind,nodejs,express,php,laravel,mysql,mongodb,docker,git,github,arduino&theme=dark&perline=10" alt="C, C++, Python, Java, JavaScript, TypeScript, React, Vite, Tailwind, Node.js, Express, PHP, Laravel, MySQL, MongoDB, Docker, Git, GitHub, Arduino">
 
-Tabel berikut menunjukkan seberapa sering saya memakainya, bukan penilaian mutu.
+Dari empat lapisan itu, ini yang paling sering saya sentuh:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="fig-stack-dark.svg">
+  <img src="fig-stack-light.svg" width="100%" alt="Lapisan kerja: antarmuka (React, Vite, Tailwind), aplikasi (Express, Laravel), data (MySQL, MongoDB), perangkat (ESP32, Arduino)">
+</picture>
 
 | Kelompok | Yang saya pakai |
 | :--- | :--- |
@@ -68,16 +73,23 @@ Prototype UI/UX aplikasi pencarian kost: alur pencarian, filter, dan tampilan de
 
 [Kode](https://github.com/aiininratnadwitanti/kost-finder)
 
-## Statistik GitHub
+## Diagram
+
+**Komposisi bahasa per proyek.** KedataForm dan Kost Finder hampir seluruhnya TypeScript. PatunganBeres justru berimbang antara Blade dan PHP, dengan sedikit JavaScript dan CSS.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aiininratnadwitanti&theme=github_dark&hide_border=true">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aiininratnadwitanti&theme=github&hide_border=true" alt="Bahasa yang paling banyak dipakai di repositori">
+  <source media="(prefers-color-scheme: dark)" srcset="fig-langs-dark.svg">
+  <img src="fig-langs-light.svg" width="100%" alt="Bar bertumpuk: KedataForm 99.4 persen TypeScript; Kost Finder 99.6 persen TypeScript; PatunganBeres 48.3 persen Blade, 43.7 persen PHP, 5.6 persen JavaScript, 2.4 persen CSS">
 </picture>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faiininratnadwitanti&query=%24.public_repos&label=repositori&style=for-the-badge&color=0969DA&labelColor=1F2328" alt="Jumlah repositori publik"> <img src="https://img.shields.io/badge/bergabung-2026-0969DA?style=for-the-badge&labelColor=1F2328" alt="Bergabung sejak 2026"> <a href="https://github.com/aiininratnadwitanti?tab=repositories"><img src="https://img.shields.io/badge/semua%20repositori-lihat-0969DA?style=for-the-badge&labelColor=1F2328" alt="Lihat semua repositori"></a>
+**Sebaran commit.** KedataForm menampung sebagian besar riwayat: 55 commit, jauh di atas PatunganBeres (8) dan Kost Finder (4).
 
-Kalender kontribusi akun ini masih kosong, jadi grafik aktivitas belum saya tampilkan. Angka di atas diambil langsung dari GitHub, bukan diketik manual.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="fig-commits-dark.svg">
+  <img src="fig-commits-light.svg" width="100%" alt="Diagram batang jumlah commit: KedataForm 55, PatunganBeres 8, Kost Finder 4">
+</picture>
+
+Angka di kedua diagram diambil dari GitHub, bukan diketik manual. Kalender kontribusi tahunan akun ini masih kosong, jadi grafik aktivitas harian belum ditampilkan.
 
 ## Pengalaman
 
