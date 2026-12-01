@@ -1,30 +1,46 @@
 ﻿<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="letterhead-dark.svg">
-  <img src="letterhead-light.svg" width="100%" alt="Aiinin Ratna Dwitanti">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="100%" alt="Aiinin Ratna Dwitanti. Web development, interface design, and IoT.">
 </picture>
 
-Mahasiswa Manajemen Informatika di Politeknik Negeri Malang. Saya merancang antarmuka web yang jelas, lalu memastikan sistem di belakangnya benar-benar bekerja.
+## Tentang saya
 
-[Email](mailto:aiininratna9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aiinin-ratna-91b4903a9/) · [Instagram](https://instagram.com/aiininratna)
+```ts
+const aiinin = {
+  role: "Mahasiswa Manajemen Informatika",
+  kampus: "Politeknik Negeri Malang",
+  fokus: ["Web Development", "UI/UX", "IoT"],
+  stack: {
+    frontend: ["React", "TypeScript", "Tailwind", "Vite"],
+    backend: ["Express", "Laravel", "MySQL", "MongoDB"],
+    perangkat: ["ESP32", "Arduino"],
+  },
+  status: "Terbuka untuk kolaborasi dan proyek freelance",
+};
+```
 
-## Profil
+Saya bekerja di persimpangan desain dan implementasi. Bagian yang paling saya nikmati adalah jarak antara keduanya: membaca kebutuhan, menyusun alur, lalu menulis kode yang membuat alur itu berjalan tanpa kejutan.
 
-Saya bekerja di persimpangan desain dan implementasi. Bagian yang saya nikmati adalah jarak antara keduanya: membaca kebutuhan, menyusun alur, lalu menulis kode yang membuat alur itu berjalan tanpa kejutan.
+## Hubungi saya
 
-- **Fokus**: web development, UI/UX, dan eksplorasi IoT.
-- **Status**: terbuka untuk kolaborasi, proyek freelance, atau diskusi seputar web dan desain antarmuka.
-- **Lokasi**: Malang, Indonesia.
+<a href="https://www.linkedin.com/in/aiinin-ratna-91b4903a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:aiininratna9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://instagram.com/aiininratna"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://github.com/aiininratnadwitanti"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 ## Keahlian
 
-Empat kelompok, sesuai yang benar-benar saya pakai di proyek. Tanda dalam kurung menunjukkan seberapa sering saya menyentuhnya, bukan penilaian mutu.
+Bahasa dan kerangka kerja yang saya pakai di proyek nyata:
+
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,react,vite,tailwind,nodejs,express,php,laravel,mysql,mongodb,docker,git,github,arduino&theme=dark&perline=10" alt="C, C++, Python, Java, JavaScript, TypeScript, React, Vite, Tailwind, Node.js, Express, PHP, Laravel, MySQL, MongoDB, Docker, Git, GitHub, Arduino">
+
+Tabel berikut menunjukkan seberapa sering saya memakainya, bukan penilaian mutu.
 
 | Kelompok | Yang saya pakai |
 | :--- | :--- |
-| Bahasa | C, C++, Python, Java, SQL, JavaScript dan TypeScript (harian), PHP (nyaman) |
-| Frontend | React, Vite, Tailwind, HTML, CSS (harian) |
-| Backend dan data | Node.js, Express, Laravel (nyaman), MySQL, MongoDB |
-| Perangkat dan alat | ESP32 dan Arduino (sedang dipelajari), Git, GitHub, Docker |
+| Harian | TypeScript, JavaScript, React, Vite, Tailwind |
+| Nyaman | PHP, Laravel, MySQL, Express, Node.js |
+| Sedang diperdalam | Python, MongoDB, ESP32, Arduino |
 
 ## Proyek
 
@@ -32,19 +48,36 @@ Empat kelompok, sesuai yang benar-benar saya pakai di proyek. Tanda dalam kurung
 
 Aplikasi pembuat formulir dengan backend Express dan MySQL, login Google OAuth 2.0, serta frontend React 19, Vite, dan Tailwind. Seluruh data form, respons, dan pengguna tersimpan di MySQL.
 
-React, TypeScript, Express, MySQL · [Kode](https://github.com/aiininratnadwitanti/kedataform) · [Demo](https://kedataform.vercel.app)
+<img src="https://img.shields.io/github/languages/top/aiininratnadwitanti/kedataform?style=for-the-badge&labelColor=1F2328" alt="Bahasa utama KedataForm"> <img src="https://img.shields.io/github/commit-activity/t/aiininratnadwitanti/kedataform?style=for-the-badge&label=commit&labelColor=1F2328" alt="Jumlah commit KedataForm"> <img src="https://img.shields.io/github/last-commit/aiininratnadwitanti/kedataform?style=for-the-badge&labelColor=1F2328" alt="Commit terakhir KedataForm">
 
-### Kost Finder
-
-Prototype UI/UX aplikasi pencarian kost: alur pencarian, filter, dan tampilan detail dengan data contoh. Fokus pada desain antarmuka, tanpa backend.
-
-React, TypeScript, UI/UX · [Kode](https://github.com/aiininratnadwitanti/kost-finder)
+[Kode](https://github.com/aiininratnadwitanti/kedataform) · [Demo](https://kedataform.vercel.app)
 
 ### PatunganBeres
 
 Aplikasi split bill dan iuran bersama: scan struk dengan AI, hitung pajak dan service charge, lalu bagikan struk digital ke tiap peserta.
 
-Laravel, PHP, MySQL, Gemini AI · [Kode](https://github.com/aiininratnadwitanti/patunganberes)
+<img src="https://img.shields.io/github/languages/top/aiininratnadwitanti/patunganberes?style=for-the-badge&labelColor=1F2328" alt="Bahasa utama PatunganBeres"> <img src="https://img.shields.io/github/commit-activity/t/aiininratnadwitanti/patunganberes?style=for-the-badge&label=commit&labelColor=1F2328" alt="Jumlah commit PatunganBeres">
+
+[Kode](https://github.com/aiininratnadwitanti/patunganberes)
+
+### Kost Finder
+
+Prototype UI/UX aplikasi pencarian kost: alur pencarian, filter, dan tampilan detail dengan data contoh. Fokus pada desain antarmuka, tanpa backend.
+
+<img src="https://img.shields.io/github/languages/top/aiininratnadwitanti/kost-finder?style=for-the-badge&labelColor=1F2328" alt="Bahasa utama Kost Finder"> <img src="https://img.shields.io/github/commit-activity/t/aiininratnadwitanti/kost-finder?style=for-the-badge&label=commit&labelColor=1F2328" alt="Jumlah commit Kost Finder">
+
+[Kode](https://github.com/aiininratnadwitanti/kost-finder)
+
+## Statistik GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aiininratnadwitanti&theme=github_dark&hide_border=true">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aiininratnadwitanti&theme=github&hide_border=true" alt="Bahasa yang paling banyak dipakai di repositori">
+</picture>
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faiininratnadwitanti&query=%24.public_repos&label=repositori&style=for-the-badge&color=0969DA&labelColor=1F2328" alt="Jumlah repositori publik"> <img src="https://img.shields.io/badge/bergabung-2026-0969DA?style=for-the-badge&labelColor=1F2328" alt="Bergabung sejak 2026"> <a href="https://github.com/aiininratnadwitanti?tab=repositories"><img src="https://img.shields.io/badge/semua%20repositori-lihat-0969DA?style=for-the-badge&labelColor=1F2328" alt="Lihat semua repositori"></a>
+
+Kalender kontribusi akun ini masih kosong, jadi grafik aktivitas belum saya tampilkan. Angka di atas diambil langsung dari GitHub, bukan diketik manual.
 
 ## Pengalaman
 
@@ -70,10 +103,6 @@ Terlibat dalam berbagai kegiatan kampus sebagai tim Publikasi, Dekorasi, dan Dok
 
 **UKM Multimedia**  
 Mengikuti kegiatan UKM Multimedia untuk mengembangkan kemampuan di bidang multimedia, berorganisasi, dan bekerja sama dalam tim.
-
-## Repositori
-
-Tiga proyek di atas adalah yang paling mewakili cara saya bekerja. Sisanya ada di [daftar repositori](https://github.com/aiininratnadwitanti?tab=repositories).
 
 ## Kontak
 

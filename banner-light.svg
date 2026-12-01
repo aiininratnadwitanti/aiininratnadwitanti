@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Aiinin Ratna Dwitanti, Web development, interface design, and IoT.">
+<rect width="1200" height="260" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="1" fill="#D1D9E0"/>
+<rect x="0" y="259" width="1200" height="1" fill="#D1D9E0"/>
+<rect x="72" y="56" width="1056" height="1" fill="#0969DA" opacity="0.35"/>
+<text x="72" y="142" font-family="'Palatino Linotype', Palatino, 'Book Antiqua', 'URW Palladio L', P052, 'Iowan Old Style', Georgia, serif" font-size="68" letter-spacing="-0.5" fill="#1F2328">Aiinin Ratna Dwitanti</text>
+<text x="72" y="186" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636E">Web development, interface design, and IoT.</text>
+<text x="1128" y="142" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="0.06" fill="#0969DA">PORTFOLIO 2026</text>
+<text x="72" y="228" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636E">Politeknik Negeri Malang</text>
+<text x="1128" y="228" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636E">Malang, Indonesia</text>
+</svg>
